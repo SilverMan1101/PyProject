@@ -38,7 +38,7 @@ sign-language-translator/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/sign-language-translator.git
+git clone https://github.com/SilverMan1101/PyProject.git
 cd sign-language-translator
 ```
 
