@@ -39,7 +39,7 @@ sign-language-translator/
 
 ```bash
 git clone https://github.com/SilverMan1101/PyProject.git
-cd sign-language-translator
+cd PyProject
 ```
 
 ### 2. Create Virtual Environment
